@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
+    <meta name="google-site-verification" content="8TN1MElMkZunkgbuv8YEH3dmP_nFajPcHBtr3Fjcw24" />
     <meta name="description" content="Md Nikuth Khan — Export Commercial Professional. I run $10M+ of RMG exports a year. Sole responsibility for main buyers OVS, LPP and KAPPA across 12+ markets, plus other buyers as needed." />
     <link rel="canonical" href="https://nikuthkhan.github.io/" />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -287,6 +288,39 @@
       footer { background: var(--navy-deep); border-top: 1px solid #22355a; padding: 26px 0 34px; color: #7e93bd; font-size: 13.5px; }
       footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
+
+      /* Abstract Markets Map */
+      .markets-map {
+        margin-top: 28px; background: var(--navy); border: 1px solid #22355a;
+        border-radius: 18px; padding: 30px 28px; overflow: hidden;
+      }
+      .markets-map svg { display: block; width: 100%; height: auto; }
+      .map-dot { fill: #6d87b3; }
+      .map-dot.is-gold { fill: var(--gold-bright); transform-box: fill-box; transform-origin: center; animation: mapPulse 3.8s ease-in-out infinite; }
+      .map-arc { fill: none; stroke: var(--gold-bright); stroke-width: 1.5; stroke-linecap: round; stroke-dasharray: 2 7; opacity: 0.5; }
+      @keyframes mapPulse { 0%, 100% { transform: scale(1); opacity: 0.75; } 50% { transform: scale(1.45); opacity: 1; } }
+      @media (max-width: 640px) { .markets-map { padding: 18px 10px; border-radius: 14px; } }
+
+      /* Sticky Mobile Bar */
+      .sticky-bar { display: none; }
+      @media (max-width: 640px) {
+        .sticky-bar {
+          display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+          padding: 10px 16px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+          background: color-mix(in srgb, var(--navy-deep) 92%, transparent);
+          backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+          border-top: 1px solid #22355a;
+          transform: translateY(110%); opacity: 0; visibility: hidden; pointer-events: none;
+          transition: transform 0.35s ease, opacity 0.35s ease, visibility 0s linear 0.35s;
+        }
+        .sticky-bar.visible {
+          transform: translateY(0); opacity: 1; visibility: visible; pointer-events: auto;
+          transition: transform 0.35s ease, opacity 0.35s ease;
+        }
+        .sticky-bar .btn { flex: 1 1 0; justify-content: center; min-width: 0; min-height: 48px; padding: 12px 10px; font-size: 15px; white-space: nowrap; }
+        footer { padding-bottom: calc(34px + 78px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+      }
+
       .reveal { animation: rise 0.7s ease-out both; }
       @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
     </style>
@@ -331,8 +365,8 @@
             <p class="proof-note">99% = document sets verified ready before handover.</p>
             <p class="buyers-line"><span class="buyers-label">Main buyers</span><span class="buyers-names">OVS · LPP · KAPPA</span><span class="buyers-more">+ other buyers as needed</span></p>
             <div class="hero-actions">
-              <a class="btn btn-gold" href="assets/Md_Nikuth_Khan_CV_Export_Commercial.pdf" download="Md_Nikuth_Khan_CV_Export_Commercial.pdf"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v11"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>Download CV</a>
-              <a class="btn btn-ghost" href="https://www.linkedin.com/in/mn-khan" target="_blank" rel="noopener"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn Profile</a>
+              <a class="btn btn-gold" href="assets/Md_Nikuth_Khan_CV_Export_Commercial.pdf" download="Md_Nikuth_Khan_CV_Export_Commercial.pdf" data-goatcounter-click="cv-download"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v11"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>Download CV</a>
+              <a class="btn btn-ghost" href="https://www.linkedin.com/in/mn-khan" target="_blank" rel="noopener" data-goatcounter-click="linkedin-click"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn Profile</a>
             </div>
             <div class="hero-meta">
               <p><b>Now:</b> Commercial Officer (Export), NR Group</p>
@@ -515,6 +549,7 @@
           </div>
 
           <h3 class="buyers-head">Main Buyer Markets</h3>
+          <div class="markets-map" aria-hidden="true"><svg id="marketsMap" viewBox="0 0 960 480" role="presentation" focusable="false"></svg></div>
           <div class="buyers">
             <div class="buyer"><h4>OVS</h4><div class="mk">Italy · UAE · India</div><p>Buyer portal, documentation and certification — handled solely by me.</p></div>
             <div class="buyer"><h4>LPP</h4><div class="mk">Poland · Romania</div><p>Buyer portal and destination-specific documentation.</p></div>
@@ -551,8 +586,8 @@
             <p>The full CV as a PDF — complete history, buyer specialisations and contact details.</p>
           </div>
           <div class="cv-actions">
-            <a class="btn btn-navy" href="assets/Md_Nikuth_Khan_CV_Export_Commercial.pdf" download="Md_Nikuth_Khan_CV_Export_Commercial.pdf"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v11"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>Download CV (PDF)</a>
-            <a class="btn btn-line" href="https://www.linkedin.com/in/mn-khan" target="_blank" rel="noopener"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>View LinkedIn</a>
+            <a class="btn btn-navy" href="assets/Md_Nikuth_Khan_CV_Export_Commercial.pdf" download="Md_Nikuth_Khan_CV_Export_Commercial.pdf" data-goatcounter-click="cv-download"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v11"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>Download CV (PDF)</a>
+            <a class="btn btn-line" href="https://www.linkedin.com/in/mn-khan" target="_blank" rel="noopener" data-goatcounter-click="linkedin-click"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>View LinkedIn</a>
           </div>
         </div>
       </section>
@@ -563,9 +598,9 @@
           <h2>Hiring for Export Commercial? Let&rsquo;s Talk.</h2>
           <p>Open to Senior Commercial and Assistant Manager — Commercial roles with leading RMG exporters.</p>
           <div class="contact-links">
-            <a class="btn btn-gold" href="mailto:nikuthkhan@gmail.com"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email</a>
-            <a class="btn btn-ghost" href="https://wa.me/Emon57x" target="_blank" rel="noopener"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/mn-khan" target="_blank" rel="noopener"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+            <a class="btn btn-gold" href="mailto:nikuthkhan@gmail.com" data-goatcounter-click="email-click"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email</a>
+            <a class="btn btn-ghost" href="https://wa.me/Emon57x" target="_blank" rel="noopener" data-goatcounter-click="whatsapp-click"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/mn-khan" target="_blank" rel="noopener" data-goatcounter-click="linkedin-click"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
           </div>
         </div>
       </section>
@@ -577,6 +612,11 @@
         <span>Export Commercial — L/C to Proceeds</span>
       </div>
     </footer>
+
+    <div class="sticky-bar" id="stickyBar">
+      <a class="btn btn-gold" href="assets/Md_Nikuth_Khan_CV_Export_Commercial.pdf" download="Md_Nikuth_Khan_CV_Export_Commercial.pdf" data-goatcounter-click="cv-download"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v11"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>Download CV</a>
+      <a class="btn btn-ghost" href="mailto:nikuthkhan@gmail.com" data-goatcounter-click="email-click"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email</a>
+    </div>
 
     <script>
       (function () {
@@ -594,6 +634,94 @@
           }
         });
       })();
+
+      // Abstract dotted world map — decorative only, no labels or markers.
+      (function () {
+        var svg = document.getElementById('marketsMap');
+        if (!svg) return;
+        var NS = 'http://www.w3.org/2000/svg';
+        // Rough continent outlines in [longitude, latitude]; dots are placed
+        // wherever a grid point falls inside one. Deliberately abstract.
+        var land = [
+          [[-168,66],[-140,70],[-125,71],[-110,68],[-95,69],[-85,66],[-80,73],[-75,72],[-65,62],[-55,52],[-65,45],[-70,42],[-74,40],[-76,35],[-80,32],[-81,26],[-84,30],[-89,30],[-94,29],[-97,26],[-97,22],[-94,18],[-90,21],[-87,21],[-88,16],[-83,9],[-79,9],[-83,15],[-92,15],[-97,16],[-105,20],[-110,24],[-114,29],[-117,33],[-122,37],[-124,46],[-130,55],[-150,60],[-165,60]],
+          [[-45,60],[-30,68],[-22,70],[-25,76],[-40,80],[-55,76],[-58,68],[-52,60]],
+          [[-79,9],[-72,12],[-64,10],[-52,5],[-44,-3],[-35,-8],[-39,-15],[-40,-22],[-48,-28],[-52,-33],[-58,-39],[-62,-41],[-65,-45],[-67,-50],[-68,-55],[-71,-54],[-74,-48],[-73,-40],[-72,-32],[-70,-20],[-70,-18],[-75,-15],[-79,-8],[-80,-4],[-80,1],[-77,4]],
+          [[-17,15],[-10,31],[-5,35],[10,37],[11,34],[20,32],[30,31],[35,28],[38,22],[40,15],[43,12],[48,11],[51,12],[48,5],[42,-2],[40,-10],[40,-18],[36,-26],[32,-29],[26,-34],[20,-35],[17,-32],[15,-27],[12,-18],[13,-10],[9,-1],[9,4],[-8,4],[-13,8],[-17,12]],
+          [[-9,37],[-9,43],[-2,49],[0,51],[5,53],[8,55],[8,57],[5,58],[5,60],[10,59],[12,55],[18,56],[21,59],[24,65],[25,71],[32,70],[45,68],[60,69],[75,72],[90,75],[105,77],[120,73],[140,72],[160,70],[178,66],[170,60],[158,52],[142,50],[141,42],[129,38],[122,38],[120,32],[122,28],[115,23],[108,18],[109,12],[104,8],[100,6],[98,10],[94,17],[91,22],[88,22],[86,20],[80,15],[77,8],[72,20],[66,25],[61,25],[57,27],[52,29],[48,30],[50,26],[55,24],[59,22],[55,17],[45,12],[43,12],[40,20],[35,28],[36,36],[30,36],[27,37],[22,37],[19,40],[15,38],[16,40],[12,44],[7,44],[3,43],[0,39],[-2,37]],
+          [[-5,50],[-3,53],[-5,55],[-3,58],[-1,57],[0,53],[1,51]],
+          [[130,31],[133,34],[137,35],[140,36],[141,40],[142,44],[140,42],[139,38],[135,34],[131,33]],
+          [[95,5],[100,0],[104,-3],[106,-6],[102,-4],[97,2]],
+          [[109,1],[113,4],[117,6],[119,1],[117,-3],[112,-3],[109,-1]],
+          [[131,-1],[136,-2],[141,-3],[146,-6],[150,-9],[147,-9],[142,-8],[136,-7],[132,-4]],
+          [[113,-22],[114,-28],[115,-34],[118,-35],[124,-33],[130,-32],[136,-35],[140,-38],[145,-38],[150,-37],[153,-30],[153,-25],[146,-19],[142,-11],[142,-17],[136,-15],[135,-12],[132,-11],[126,-14],[122,-17],[118,-20],[114,-21]],
+          [[167,-45],[172,-41],[174,-37],[176,-38],[173,-42],[169,-46]]
+        ];
+        function inside(lon, lat, poly) {
+          var hit = false;
+          for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+            var xi = poly[i][0], yi = poly[i][1], xj = poly[j][0], yj = poly[j][1];
+            if ((yi > lat) !== (yj > lat) && lon < (xj - xi) * (lat - yi) / (yj - yi) + xi) hit = !hit;
+          }
+          return hit;
+        }
+        function x(lon) { return (lon + 180) / 360 * 960; }
+        function y(lat) { return (82 - lat) / 140 * 480; }
+        // Subtle dashed arcs across open water — abstract, tied to no place.
+        var arcs = [
+          'M ' + x(-95) + ' ' + y(38) + ' Q ' + x(-45) + ' ' + y(72) + ' ' + x(12) + ' ' + y(46),
+          'M ' + x(8) + ' ' + y(44) + ' Q ' + x(55) + ' ' + y(74) + ' ' + x(105) + ' ' + y(42),
+          'M ' + x(-62) + ' ' + y(-12) + ' Q ' + x(-18) + ' ' + y(28) + ' ' + x(24) + ' ' + y(6),
+          'M ' + x(58) + ' ' + y(24) + ' Q ' + x(96) + ' ' + y(-6) + ' ' + x(134) + ' ' + y(-24)
+        ];
+        arcs.forEach(function (d) {
+          var path = document.createElementNS(NS, 'path');
+          path.setAttribute('d', d);
+          path.setAttribute('class', 'map-arc');
+          svg.appendChild(path);
+        });
+        var seed = 7;
+        function rand() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+        for (var lat = 78; lat >= -56; lat -= 2.6) {
+          for (var lon = -178; lon <= 178; lon += 3) {
+            var onLand = false;
+            for (var k = 0; k < land.length; k++) {
+              if (inside(lon, lat, land[k])) { onLand = true; break; }
+            }
+            if (!onLand) continue;
+            var gold = rand() < 0.035;
+            var c = document.createElementNS(NS, 'circle');
+            c.setAttribute('cx', x(lon).toFixed(1));
+            c.setAttribute('cy', y(lat).toFixed(1));
+            c.setAttribute('r', gold ? '4' : '2.6');
+            c.setAttribute('class', gold ? 'map-dot is-gold' : 'map-dot');
+            if (gold) {
+              c.style.animationDelay = (rand() * 3.8).toFixed(2) + 's';
+            } else {
+              c.setAttribute('opacity', (0.5 + rand() * 0.45).toFixed(2));
+            }
+            svg.appendChild(c);
+          }
+        }
+      })();
+
+      // Sticky mobile bar: show after the hero, hide at the contact section.
+      (function () {
+        var bar = document.getElementById('stickyBar');
+        var hero = document.querySelector('.hero');
+        var contact = document.getElementById('contact');
+        if (!bar || !hero || !contact || !('IntersectionObserver' in window)) return;
+        var heroVisible = true, contactVisible = false;
+        function update() {
+          bar.classList.toggle('visible', !heroVisible && !contactVisible);
+        }
+        new IntersectionObserver(function (entries) {
+          heroVisible = entries[0].isIntersecting; update();
+        }).observe(hero);
+        new IntersectionObserver(function (entries) {
+          contactVisible = entries[0].isIntersecting; update();
+        }).observe(contact);
+      })();
     </script>
+    <script data-goatcounter="https://nikuthkhan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </body>
 </html>
